@@ -10,6 +10,25 @@
 
 点击预览可下载 1920 × 1080 的 JPG 原图。第二款取自成片 **01:16.4**，金色竖线上有六个音同时延响，底部是同一时刻的混音频谱。
 
+## B 站投稿简介
+
+```text
+JVKE《this is what space feels like》｜星夜编曲谱
+
+前奏里，先听钢琴，再看音条穿过金线。到 01:16.4，高低两个八度的 D、F、A 同时亮起，右下角也能看到对应的六个琴键。跟着 192 根频谱柱和双语逐词高亮，听听这首歌里藏了多少层声音。
+
+原唱 JVKE
+作曲 ZVC / Jake Lawson
+中文译词 伤感咩吖
+钢琴谱采用 PianoBlox Sheets 的 Hard 版，九个片段共 553 个音符与录音对齐。
+https://pianoblox.com/generated/songs/this-is-what-space-feels-like-jvke/hard.json
+
+GitHub 项目仓库
+https://github.com/SomeVincentZyuMaths/jvke-space-feels-like-pv
+
+原曲、录音、歌词、译词、封面美术及钢琴改编谱的版权归各自原作者或权利人所有。
+```
+
 ## 星夜编曲谱 V1.2
 
 1920 × 1080，60 fps。原曲约 03:03，曲末多留 4 秒展示出处。前奏用单曲封面作全幅背景，镜头缓慢平移，花枝上的光随混音变化。前奏结束后，双语歌词从画面中心靠近，英文逐词高亮，中文按对应短语高亮。
