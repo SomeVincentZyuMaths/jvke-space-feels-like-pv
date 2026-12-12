@@ -1,0 +1,11 @@
+# Track source, subtitles and small README previews. Full-size media lives in Releases.
+*
+!*/
+!/.gitignore
+!/.gitattributes
+!*.[mM][dD]
+!*.[mM][aA][rR][kK][dD][oO][wW][nN]
+!/src/**/*.py
+!/src/**/*.glsl
+!/subtitles/*.srt
+!/docs/covers/*.jpg

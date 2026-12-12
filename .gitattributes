@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.glsl text eol=lf
+*.[sS][rR][tT] text eol=lf linguist-language=SubRip-Text linguist-detectable -linguist-documentation -linguist-vendored -linguist-generated
+*.[mM][dD] text eol=lf linguist-language=Markdown linguist-detectable -linguist-documentation
+*.[mM][aA][rR][kK][dD][oO][wW][nN] text eol=lf linguist-language=Markdown linguist-detectable -linguist-documentation
+.gitignore text eol=lf
+.gitattributes text eol=lf
+*.jpg binary
