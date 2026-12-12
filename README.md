@@ -1,6 +1,16 @@
 # JVKE · this is what space feels like
 
-[下载 V1.2 成片与封面](https://github.com/SomeVincentZyuMaths/jvke-space-feels-like-pv/releases/tag/v1.2) · [简体中文 SRT](subtitles/space.zh-CN.srt) · [English SRT](subtitles/space.en.srt)
+[下载 V1.2 成片](https://github.com/SomeVincentZyuMaths/jvke-space-feels-like-pv/releases/download/v1.2/JVKE-this-is-what-space-feels-like-v1.2-1080p60.mp4) · [四款投稿封面](https://github.com/SomeVincentZyuMaths/jvke-space-feels-like-pv/releases/tag/v1.2) · [简体中文 SRT](subtitles/space.zh-CN.srt) · [English SRT](subtitles/space.en.srt)
+
+| 花枝星轨 | 星夜编曲谱 |
+| :---: | :---: |
+| [![花枝环绕金色轨道与斜体歌名](docs/covers/01-orbit.jpg)](https://github.com/SomeVincentZyuMaths/jvke-space-feels-like-pv/releases/download/v1.2/01-orbit.jpg) | [![判定线上的钢琴和弦与三色频谱](docs/covers/02-score.jpg)](https://github.com/SomeVincentZyuMaths/jvke-space-feels-like-pv/releases/download/v1.2/02-score.jpg) |
+| **黑胶唱片** | **星球倒影** |
+| [![暖白唱片内页与花枝黑胶唱片](docs/covers/03-vinyl.jpg)](https://github.com/SomeVincentZyuMaths/jvke-space-feels-like-pv/releases/download/v1.2/03-vinyl.jpg) | [![星球、花枝和水面上的歌名倒影](docs/covers/04-eclipse.jpg)](https://github.com/SomeVincentZyuMaths/jvke-space-feels-like-pv/releases/download/v1.2/04-eclipse.jpg) |
+
+点击预览可下载 1920 × 1080 的 JPG 原图。第二款取自成片 **01:16.4**，金色竖线上有六个音同时延响，底部是同一时刻的混音频谱。
+
+## 星夜编曲谱 V1.2
 
 1920 × 1080，60 fps。原曲约 03:03，曲末多留 4 秒展示出处。前奏用单曲封面作全幅背景，镜头缓慢平移，花枝上的光随混音变化。前奏结束后，双语歌词从画面中心靠近，英文逐词高亮，中文按对应短语高亮。
 
@@ -43,5 +53,7 @@ V1.1 的频谱从低频的橄榄绿渐变到中频的花蕊金和高频的花苞
 ```powershell
 uv run --python 3.12 src/v1.2/render.py
 ```
+
+生成四款封面需要原画 `cover/space.jpg` 和 V1.2 成片。使用 Release 的 MP4 时，将它保存为 `output/v1.2/JVKE - this is what space feels like (V1.2 1080p60).mp4`。运行 `uv run --python 3.12 src/v1.2/covers.py`，原图写入 `output/v1.2/covers/`，小图写入 `docs/covers/`。[封面生成脚本](src/v1.2/covers.py)
 
 [V1.2 渲染入口](src/v1.2/render.py) · [钢琴交点](src/v1.2/score.glsl) · [逐词发光](src/v1.2/lyrics.glsl) · [眩光合成](src/v1.2/reflow.glsl) · [频谱和拍灯](src/v1.2/instruments.glsl) · [原画背景与星光](src/v1.2/night.glsl) · [编曲谱分析](src/analysis/analyze.py) · [歌词校时](src/analysis/timing.py) · [V1.1 渲染入口](src/v1.1/render.py) · [V1 渲染入口](src/render.py)
